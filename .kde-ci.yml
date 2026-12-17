@@ -3,10 +3,7 @@ Dependencies:
    'require':
     'frameworks/extra-cmake-modules': '@same'
     'frameworks/ki18n': '@same'
-    'frameworks/kguiaddons': '@same'
     'frameworks/kwidgetsaddons': '@same'
-    'frameworks/kconfigwidgets': '@same'
-    'frameworks/kitemviews': '@same'
     'frameworks/kconfig': '@same'
     'frameworks/kcolorscheme': '@same'
     'frameworks/kiconthemes': '@same'
