@@ -170,8 +170,8 @@ int main(int argc, char **argv)
             qDebug() << "installing...";
             installedCount++;
             auto transaction = KNSCore::Transaction::installLinkId(&engine, entry, linkid);
-            QObject::connect(transaction, &KNSCore::Transaction::signalErrorCode, onError);
-            QObject::connect(transaction, &KNSCore::Transaction::signalEntryEvent, [&installedCount](auto entry, auto event) {
+            QObject::connect(transaction, &KNSCore::Transaction::signalErrorCode, transaction, onError);
+            QObject::connect(transaction, &KNSCore::Transaction::signalEntryEvent, transaction, [&installedCount](auto entry, auto event) {
                 if (event == KNSCore::Entry::StatusChangedEvent) {
                     if (entry.status() == KNSCore::Entry::Installed) {
                         installedCount--;

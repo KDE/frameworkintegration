@@ -49,7 +49,7 @@ int main(int argc, char **argv)
     auto *layout = new QVBoxLayout(&w);
 
     QPushButton *showDialogButton = new QPushButton(QStringLiteral("Dialog"), &w);
-    QObject::connect(showDialogButton, &QPushButton::clicked, &showDialog);
+    QObject::connect(showDialogButton, &QPushButton::clicked, showDialogButton, &showDialog);
     layout->addWidget(showDialogButton);
     w.resize(200, 200);
     w.show();
